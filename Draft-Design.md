@@ -1,6 +1,8 @@
-/company CREATE/GET
 
-/invoice CREATE/GET
+Endpoint | HTTP Method | Request Data | Response
+---------|-------------|-------------|---------
+/company | POST|              |
+/invoice | POST| |
 
 /invoice/<1234>/ CREATE
 
