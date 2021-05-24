@@ -8,4 +8,4 @@ Endpoint | HTTP Method |Description                      | Request Data        |
 /invoices/1234/|POST    |Add line item to invoice 1234    ||
 /invoices/1234/|DELETE  |Delete invoice 1234    | |`{"status": "OK", "status_code":200, "data":"Invoice deleted successfully."}`
 /invoices/1234/|POST    |Update invoice 1234    | `{"company": "Microsoft", "payment_status":"Paid"}`|`{"status": "OK", "status_code":200, "data":"Invoice updated successfully."}`
-/invoice?company=ABC| GET | Get all invoices for company ABC||
+/invoices?company=ABC| GET | Get all invoices for company ABC||
